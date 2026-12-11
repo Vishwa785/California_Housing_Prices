@@ -41,6 +41,8 @@ The scatter plot below contrasts actual housing prices against the model's predi
    ```bash
    git clone https://github.com/your-username/housing-price-regression.git
 2. Install dependencies:
+   ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn
-3. Run the script:
+4. Run the script:
+   ```bash
    python regression_model.py   
